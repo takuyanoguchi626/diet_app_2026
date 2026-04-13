@@ -1,0 +1,69 @@
+.calendar-panel {
+  margin: 24px 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  background-color: var(--bg);
+}
+
+.calendar-panel .rbc-calendar {
+  color: var(--text-h);
+}
+
+.calendar-panel .rbc-toolbar button {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-h);
+}
+
+.calendar-panel .rbc-toolbar button:hover,
+.calendar-panel .rbc-toolbar button:focus {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+}
+
+.calendar-panel .rbc-today {
+  background: var(--accent-bg);
+}
+
+.week-calendar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+  margin: 24px 0;
+}
+
+.week-calendar__day {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text-h);
+  padding: 12px 8px;
+  min-height: 84px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.week-calendar__day:hover {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+}
+
+.week-calendar__day--selected {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+}
+
+.week-calendar__weekday {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.week-calendar__date {
+  font-size: 20px;
+  font-weight: 600;
+}
